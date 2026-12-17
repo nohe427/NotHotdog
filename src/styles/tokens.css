@@ -1,0 +1,66 @@
+:root {
+  /* Studio Dark Surfaces */
+  --bg-backdrop: #141210;
+  --bg-stage: #191614;
+  --bg-viewport: #0d0b0a;
+  --bg-surface-dark: #221e1b;
+  --bg-surface-elevated: #2c2723;
+  --bg-glass-dark: rgba(20, 18, 16, 0.86);
+  --bg-glass-pill: rgba(34, 30, 27, 0.92);
+
+  /* Crisp Warm Sheet Surfaces */
+  --bg-sheet: #faf7f2;
+  --bg-sheet-muted: #f0ebe1;
+  --bg-sheet-hover: #e5ded1;
+
+  /* High-Contrast Inks */
+  --ink-on-dark: #faf7f2;
+  --ink-on-dark-muted: #c2b9ac;
+  --ink-on-dark-subtle: #968d80;
+  --ink-on-light: #1a1714;
+  --ink-on-light-muted: #5a5248;
+
+  /* Hairline Borders */
+  --border-dark: rgba(250, 247, 242, 0.12);
+  --border-dark-strong: rgba(250, 247, 242, 0.24);
+  --border-light: rgba(26, 23, 20, 0.12);
+  --border-light-strong: rgba(26, 23, 20, 0.24);
+
+  /* Iconic SeeFood Verdict Palette */
+  --verdict-hotdog: #22b54b;
+  --verdict-hotdog-deep: #189139;
+  --verdict-hotdog-ink: #125e28;
+  --verdict-hotdog-tint: rgba(34, 181, 75, 0.14);
+
+  --verdict-not-hotdog: #e32b2b;
+  --verdict-not-hotdog-deep: #bd1e1e;
+  --verdict-not-hotdog-ink: #9e1919;
+  --verdict-not-hotdog-tint: rgba(227, 43, 43, 0.14);
+
+  /* Warm Diner Accents */
+  --accent-mustard: #f2b705;
+  --accent-mustard-ink: #6b4900;
+  --accent-neutral: #6b6359;
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-stage: 0 32px 84px rgba(0, 0, 0, 0.72), 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.48);
+  --shadow-emblem: 0 10px 26px rgba(0, 0, 0, 0.44);
+  --shadow-sheet: 0 -16px 48px rgba(0, 0, 0, 0.48);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1.28, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
